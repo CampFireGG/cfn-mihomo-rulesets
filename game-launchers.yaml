@@ -7,6 +7,7 @@ payload:
   - DOMAIN-SUFFIX,ubisoftconnect.com
   - DOMAIN-SUFFIX,uplay.com
   - PROCESS-NAME,hydra-python-rpc.exe
+  - PROCESS-NAME,*Hydra.*
 
   - DOMAIN-SUFFIX,epicgames.com # Epic Games
 
