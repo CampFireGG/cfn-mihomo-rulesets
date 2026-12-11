@@ -112,8 +112,9 @@ payload:
 
   # Party Animals
   - PROCESS-NAME,PartyAnimals.exe
+  
   # Path Of Exile 2
-  - PathOfExileSteam.exe
+  - PROCESS-NAME,PathOfExileSteam.exe
 
   # PEAK
   - PROCESS-NAME,PEAK.exe
