@@ -16,7 +16,7 @@ payload:
 
   - PROCESS-NAME-REGEX,(?i).*Epic.* # Epic Games
   - PROCESS-NAME-REGEX,(?i).*Riot.* # Epic Games
-  - PROCESS-NAME-REGEX,(?i).*Steam.* # Steam
+  - PROCESS-NAME-REGEX,Steam.* # Steam
   - PROCESS-NAME-REGEX,(?i).*Battle.net.* # Battle.net
   - DOMAIN-SUFFIX,blizzard.com # Blizzard
   - DOMAIN-SUFFIX,battle.net
